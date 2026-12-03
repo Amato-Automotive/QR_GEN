@@ -2009,9 +2009,9 @@
         },
         {
             "store_code": "FJL049",
-            "store_name": "JALARAM CAR LINING",
+            "store_name": "JALARAM LINING",
             "address": "SHOP NO. 2 SAIBHAM SHOPPING CENTER NEAR ABC CIRCLE OPP. MARUTI TRUE VALUE PIN CODE 392001",
-            "city": "BAHARUCH",
+            "city": "BHARUCH",
             "state": "GUJARAT",
             "contact_number": "9377411655",
             "since": "11-Sep-18"
@@ -3440,7 +3440,7 @@
         },
         {
             "store_code": "FHCC300",
-            "store_name": "HASE AUTO CARE",
+            "store_name": "HASE'S CAR CUSTOMS",
             "address": "Takshak Apartment, Behind Balaji Lawns, Nagalapark, Kolhapur 416003",
             "city": "KOLHAPUR",
             "state": "MAHARASHTRA",
@@ -3472,6 +3472,33 @@
             "city": "MUMBAI",
             "state": "MAHARASHTRA",
             "contact_number": "9152963385",
+            "since": "N/A"
+        },
+        {
+            "store_code": "FKCS312",
+            "store_name": "KRISHNA CAR SAJAWAT",
+            "address": "Shop No. 3, Kuber Palms, Mahavir Turning Road, Nr. Shakti Marbal G.I.D.C., Ankleshwar-393002, Dist. Bharuch, Gujarat",
+            "city": "ANKLESHWAR",
+            "state": "GUJARAT",
+            "contact_number": "9724950295 / 9724157140",
+            "since": "N/A"
+        },
+        {
+            "store_code": "FHA311",
+            "store_name": "HANSRAJ AUTO",
+            "address": "Opposite Circuit House, Jaipur Road, Sikar, Rajasthan 332001",
+            "city": "SIKAR",
+            "state": "RAJASTHAN",
+            "contact_number": "9461950555",
+            "since": "N/A"
+        },
+        {
+            "store_code": "FRA312",
+            "store_name": "RAJASTHAN AUTO SOLUTIONS",
+            "address": "Plot No. 9, Shri Ram Colony 2N, Malviya Nagar, Jaipur, Rajasthan 302017",
+            "city": "JAIPUR",
+            "state": "RAJASTHAN",
+            "contact_number": "9001181267",
             "since": "N/A"
         }
     ]
